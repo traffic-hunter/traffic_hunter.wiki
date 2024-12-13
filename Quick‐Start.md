@@ -78,12 +78,16 @@ spring:
 
 ### JAR
 
+```
+java -DDB_IP=localhost:5432 -DDB_NAME=db_name -DUSER_NAME=admin -DPASSWORD=password -jar Traffic-Hunter-Server.jar
+```
+
 ### Docker
 
 ```
 docker run -d -p 9100:9100 --name Traffic-Hunter \
  -e DB_IP=localhost:5432 \
- -e DB_NAME=postgres \
+ -e DB_NAME=db_name \
  -e USER_NAME=admin \
  -e PASSWORD=password \
  traffic-hunter:1.0.0
