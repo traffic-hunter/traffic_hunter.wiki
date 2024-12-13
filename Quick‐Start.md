@@ -5,9 +5,60 @@
 ### Step.1
 
 - An environment configuration file is required for the agent. The file format should be in **YAML**.
+- Create a Yaml file and place it in the desired path.
 
+```yaml
 
+agent:
+  name: myAgent
+  jar: /Users/yungwang-o/Documents/agent/my-agent.jar
+  server-uri: localhost:9100
+  target-uri: localhost:8080                                                                                               
+  interval: 5
+  retry:
+     max-attempt: 10
+     backoff:
+       interval-millis: 1000
+       multiplier: 2
+```
+
+- `name` : Specifies the unique name of the agent. (e.g., myAgent).
+
+- `jar` : The file path to the agent's JAR file. (e.g., /path/my-agent.jar).
+
+- `server-uri` : Server uri (e.g., localhost:9100).
+
+- `target-uri` : Target App uri (e.g., localhost:8080).
+
+- `interval` : The interval (in seconds) at which the agent sends metrics or traces to the server. (e.g., 5 seconds).
+
+- `retry` : A section defining the retry mechanism for the agent when it fails to send data to the server.
+
+   - `max-attempt` : The maximum number of retry attempts the agent makes in case of failure (e.g., 10).
+
+   - `backoff`: A subsection defining the backoff policy for retries.
+
+      - `interval-millis`: The initial delay (in milliseconds) between retry attempts (e.g., 1000 milliseconds).
+
+      - `multiplier`: The multiplier for the exponential backoff. After each retry attempt, the delay increases by multiplying the previous delay by this value (e.g., 2).
 
 ### Step.2
+
+- Place the YAML file in the desired directory and configure the application to launch with the Java agent at runtime.
+
+```
+java -javaagent:/Users/yungwang-o/Documents/agent/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
+
+```
+
+- `-javaagnet` : agent jar path
+- `-Dtraffichunter.config` : yaml file path
+
+### Step.3
+
+- It is highly recommended to start the server before starting the agent.
+- After launching the agent, wait approximately 8 seconds until the message **start metric send!!** appears. Metrics will begin transmitting once this message is displayed. Please wait until it appears.
+
+
 
 ## Server
