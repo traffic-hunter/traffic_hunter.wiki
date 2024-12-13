@@ -65,6 +65,7 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 - The server only requires additional configuration for database-related information.
 - The following code represents the actual YAML configuration file for the server environment. This file requires `DB_IP`, `DB_NAME`, `USER_NAME`, and `PASSWORD`.
+- This server uses port 9100.
 
 ```yaml
 spring:
@@ -79,4 +80,12 @@ spring:
 
 ### Docker
 
+```
+docker run -d -p 9100:9100 --name Traffic-Hunter \
+ -e DB_IP=localhost:5432 \
+ -e DB_NAME=postgres \
+ -e USER_NAME=admin \
+ -e PASSWORD=password \
+ traffic-hunter:1.0.0
 
+```
