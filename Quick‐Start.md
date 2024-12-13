@@ -57,13 +57,14 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 ### Step.3
 
 - It is highly recommended to start the server before starting the agent.
-- After launching the agent, wait approximately 8 seconds until the message **start metric send!!** appears. Metrics will begin transmitting once this message is displayed. Please wait until it appears.
+- After launching the agent, wait approximately 8 seconds until the message `start metric send!!` appears. Metrics will begin transmitting once this message is displayed. Please wait until it appears.
 
 <img width="1010" alt="스크린샷 2024-12-13 오후 4 36 21" src="https://github.com/user-attachments/assets/1462242c-eb9c-433e-9fda-ba22d541dd4c" />
 
 ## Server
 
 - The server only requires additional configuration for database-related information.
+- The following code represents the actual YAML configuration file for the server environment. This file requires `DB_IP`, `DB_NAME`, `USER_NAME`, and `PASSWORD`.
 
 ```yaml
 spring:
