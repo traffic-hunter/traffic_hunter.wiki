@@ -47,11 +47,11 @@ agent:
 - Place the YAML file in the desired directory and configure the application to launch with the Java agent at runtime.
 
 ```
-java -javaagent:/Users/yungwang-o/Documents/agent/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
+java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 ```
 
-- `-javaagnet` : agent jar path
+- `-javaagent` : agent jar path
 - `-Dtraffichunter.config` : yaml file path
 
 ### Step.3
@@ -59,6 +59,23 @@ java -javaagent:/Users/yungwang-o/Documents/agent/my-agent.jar -Dtraffichunter.c
 - It is highly recommended to start the server before starting the agent.
 - After launching the agent, wait approximately 8 seconds until the message **start metric send!!** appears. Metrics will begin transmitting once this message is displayed. Please wait until it appears.
 
-
+<img width="1010" alt="스크린샷 2024-12-13 오후 4 36 21" src="https://github.com/user-attachments/assets/1462242c-eb9c-433e-9fda-ba22d541dd4c" />
 
 ## Server
+
+- The server only requires additional configuration for database-related information.
+
+```yaml
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: ${USER_NAME}
+    password: ${PASSWORD}
+    url: jdbc:postgresql://${DB_IP}/${DB_NAME}
+```
+
+### JAR
+
+### Docker
+
+
