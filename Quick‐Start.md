@@ -95,6 +95,8 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 ## DataBase
 
+- `TimescaleDB` enhances APM systems by providing `efficient time-series data storage` with `advanced compression`, reducing storage costs while retaining performance. Its seamless integration as a `PostgreSQL extension` allows developers to leverage familiar SQL for querying metrics, traces, and logs. This makes it ideal for handling `high-throughput APM data`, enabling `real-time analytics` and historical insights without additional database complexity.
+
 - [TimescaleDB Install](https://docs.timescale.com/self-hosted/latest/install/)
 
 ## Server
@@ -147,4 +149,10 @@ docker run -d -p 9100:9100 --name Traffic-Hunter \
  traffic-hunter:1.0.0
 
 ```
+
+## Visualization
+
+- `Grafana` is used in conjunction with TimescaleDB to deliver an optimal UI for monitoring and visualization.
+
+- [Grafana Install](https://grafana.com/docs/grafana/latest/setup-grafana/installation/)
 
