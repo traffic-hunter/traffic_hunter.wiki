@@ -1,5 +1,3 @@
-# Quick Start!!
-
 ## Target Applicaiton
 
 - Before running the Traffic Hunter agent, you need to install `Spring Actuator` in your application. Additionally, update your `application.yml` file with the following configuration
