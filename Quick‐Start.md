@@ -105,7 +105,7 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 ### Notes
 
-- If the file `/home/traffic-hunter/key/xxx_agent_id.txt` discovers, _**do not delete it under any circumstances.**_ This `.txt` file contains the identification code of the agent. _**Deleting it may cause data loss issues during the agent's runtime.**_
+- If you discover the file `/home/traffic-hunter/key/xxx_agent_id.txt`, _**do not delete it under any circumstances.**_ This `.txt` file contains the identification code of the agent. _**Deleting it may cause data loss issues during the agent's runtime.**_
 
 ## _DataBase_
 
