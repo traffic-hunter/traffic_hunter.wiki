@@ -179,7 +179,15 @@ docker run -d -p 9100:9100 --name Traffic-Hunter \
 
 ### Import Dashboard
 
+- Install Dashboard json.
 
+```
+curl -L -O https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-visualization.json
+```
+
+```
+wget https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-visualization.json
+```
 
 #### Step.1 
 
