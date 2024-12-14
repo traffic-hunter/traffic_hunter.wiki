@@ -34,6 +34,16 @@ spring:
 
 ## Agent
 
+### Download
+
+```
+curl -L -O https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-agent-v1.0.0.jar
+```
+
+```
+wget https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-agent-v1.0.0.jar
+```
+
 ### Step.1
 
 - An environment configuration file is required for the agent. The file format should be in **YAML**.
@@ -116,11 +126,25 @@ spring:
 
 ### JAR
 
+#### Download
+
+```
+curl -L -O https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-server-v1.0.0.jar
+```
+
+```
+wget https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traffic-hunter-agent-v1.0.0.jar
+```
+
+#### Command
+
 ```
 java -DDB_IP=localhost:5432 -DDB_NAME=db_name -DUSER_NAME=admin -DPASSWORD=password -jar Traffic-Hunter-Server.jar
 ```
 
 ### Docker
+
+#### Download
 
 ```
 docker pull qkfks1234/traffic-hunter:1.0.0
@@ -138,7 +162,7 @@ docker pull --platform linux/amd64 qkfks1234/traffic-hunter:1.0.0
 docker pull --platform linux/arm64 qkfks1234/traffic-hunter:1.0.0
 ```
 
-- Command
+#### Command
 
 ```
 docker run -d -p 9100:9100 --name Traffic-Hunter \
