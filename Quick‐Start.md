@@ -1,4 +1,4 @@
-## Target Applicaiton
+## _Target Applicaiton_
 
 - Before running the Traffic Hunter agent, you need to install `Spring Actuator` in your application. Additionally, update your `application.yml` file with the following configuration
 - The agent collects metrics using `JMX (Java Management Extensions)`, making the configuration of `Actuator` mandatory.
@@ -30,7 +30,7 @@ spring:
     unique-names: true
 ```
 
-## Agent
+## _Agent_
 
 ### Download
 
@@ -100,13 +100,13 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 <img width="1010" alt="스크린샷 2024-12-13 오후 4 36 21" src="https://github.com/user-attachments/assets/1462242c-eb9c-433e-9fda-ba22d541dd4c" />
 
-## DataBase
+## _DataBase_
 
 - `TimescaleDB` enhances APM systems by providing `efficient time-series data storage` with `advanced compression`, reducing storage costs while retaining performance. Its seamless integration as a `PostgreSQL extension` allows developers to leverage familiar SQL for querying metrics, traces, and logs. This makes it ideal for handling `high-throughput APM data`, enabling `real-time analytics` and historical insights without additional database complexity.
 
 - [TimescaleDB Install](https://docs.timescale.com/self-hosted/latest/install/)
 
-## Server
+## _Server_
 
 - The server only requires additional configuration for database-related information.
 - The following code represents the actual YAML configuration file for the server environment. This file requires `DB_IP`, `DB_NAME`, `USER_NAME`, and `PASSWORD`.
@@ -171,7 +171,7 @@ docker run -d -p 9100:9100 --name Traffic-Hunter \
 
 ```
 
-## Visualization
+## _Visualization_
 
 - `Grafana` is used in conjunction with TimescaleDB to deliver an optimal UI for monitoring and visualization.
 
