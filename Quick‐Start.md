@@ -103,6 +103,10 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 <img width="1010" alt="스크린샷 2024-12-13 오후 4 36 21" src="https://github.com/user-attachments/assets/1462242c-eb9c-433e-9fda-ba22d541dd4c" />
 
+### Notes
+
+- If the file `/home/traffic-hunter/key/xxx_agent_id.txt` exists, _**do not delete it under any circumstances.**_ This `.txt` file contains the identification code of the agent. _**Deleting it may cause data loss issues during the agent's runtime.**_
+
 ## _DataBase_
 
 - `TimescaleDB` enhances APM systems by providing `efficient time-series data storage` with `advanced compression`, reducing storage costs while retaining performance. Its seamless integration as a `PostgreSQL extension` allows developers to leverage familiar SQL for querying metrics, traces, and logs. This makes it ideal for handling `high-throughput APM data`, enabling `real-time analytics` and historical insights without additional database complexity.
