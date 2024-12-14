@@ -93,6 +93,10 @@ java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
 
 <img width="1010" alt="스크린샷 2024-12-13 오후 4 36 21" src="https://github.com/user-attachments/assets/1462242c-eb9c-433e-9fda-ba22d541dd4c" />
 
+## DataBase
+
+- [TimescaleDB Install](https://docs.timescale.com/self-hosted/latest/install/)
+
 ## Server
 
 - The server only requires additional configuration for database-related information.
@@ -115,6 +119,24 @@ java -DDB_IP=localhost:5432 -DDB_NAME=db_name -DUSER_NAME=admin -DPASSWORD=passw
 ```
 
 ### Docker
+
+```
+docker pull qkfks1234/traffic-hunter:1.0.0
+```
+
+- linux/amd64
+
+```
+docker pull --platform linux/amd64 qkfks1234/traffic-hunter:1.0.0
+```
+
+- linux/arm64
+
+```
+docker pull --platform linux/arm64 qkfks1234/traffic-hunter:1.0.0
+```
+
+- Command
 
 ```
 docker run -d -p 9100:9100 --name Traffic-Hunter \
