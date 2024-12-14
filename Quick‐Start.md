@@ -90,7 +90,6 @@ agent:
 
 ```
 java -javaagent:/path/my-agent.jar -Dtraffichunter.config=/path/agent-env.yml
-
 ```
 
 - `-javaagent` : agent jar path
