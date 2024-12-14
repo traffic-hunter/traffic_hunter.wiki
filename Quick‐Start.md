@@ -3,6 +3,11 @@
 ## Target Applicaiton
 
 - Before running the Traffic Hunter agent, you need to install `Spring Actuator` in your application. Additionally, update your `application.yml` file with the following configuration
+- The agent collects metrics using `JMX (Java Management Extensions)`, making the configuration of `Actuator` mandatory.
+
+```gradle
+implementation 'org.springframework.boot:spring-boot-starter-actuator'
+```
 
 ```yaml
 management:
