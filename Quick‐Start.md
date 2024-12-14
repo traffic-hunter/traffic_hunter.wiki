@@ -1,7 +1,9 @@
 ## _Target Applicaiton_
 
 - The target application is recommended to use `Spring Framework 6.x` and `Spring Boot 3.x` versions. It is also advised to configure `Spring Actuator to the latest version`. Lower versions may not function properly or could encounter compatibility issues.
+
 - Before running the Traffic Hunter agent, you need to install `Spring Actuator` in your application. Additionally, update your `application.yml` file with the following configuration
+
 - The agent collects metrics using `JMX (Java Management Extensions)`, making the configuration of `Actuator` mandatory.
 
 ```gradle
