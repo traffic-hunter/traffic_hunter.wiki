@@ -53,7 +53,7 @@ wget https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traff
 
 agent:
   name: myAgent
-  jar: /Users/yungwang-o/Documents/agent/traffic-hunter-agent-v1.0.0.jar
+  jar: /jar-path/traffic-hunter-agent-v1.0.0.jar
   server-uri: localhost:9100
   target-uri: localhost:8080                                                                                               
   interval: 5
