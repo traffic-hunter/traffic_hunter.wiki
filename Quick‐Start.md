@@ -1,5 +1,32 @@
 # Quick Start!!
 
+## Target Applicaiton
+
+- Before running the Traffic Hunter agent, you need to install `Spring Actuator` in your application. Additionally, update your `application.yml` file with the following configuration
+
+```yaml
+management:
+  endpoints:
+    jmx:
+      exposure:
+        include: "*"
+
+server:
+  tomcat:
+    mbeanregistry:
+      enabled: true
+
+spring:
+  datasource:
+    hikari:
+      register-mbeans: true
+    tomcat:
+      jmx-enabled: true
+
+  jmx:
+    unique-names: true
+```
+
 ## Agent
 
 ### Step.1
@@ -93,3 +120,4 @@ docker run -d -p 9100:9100 --name Traffic-Hunter \
  traffic-hunter:1.0.0
 
 ```
+
