@@ -208,7 +208,7 @@ wget https://github.com/yungwangoh/traffic_hunter/releases/download/v1.0.0/traff
 
 #### Step.3
 
-- Upload dashboard json.
+- Upload dashboard json -> Load
 
 <img width="1440" alt="스크린샷 2024-12-14 오후 10 51 32" src="https://github.com/user-attachments/assets/32f4a861-542e-4e5a-914c-2553ee64af69" />
 
